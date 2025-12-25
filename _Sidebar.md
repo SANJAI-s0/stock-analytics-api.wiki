@@ -5,4 +5,6 @@
 - [Architecture](Architecture)
 - [API Endpoints](API-Endpoints)
 - [Frontend](Frontend)
+- [Screenshots](Screenshots)
+- [Conclusion](Conclusion)
 - [Setup](Setup)
